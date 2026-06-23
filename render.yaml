@@ -1,0 +1,10 @@
+# Render.com Blueprint — deploy as a free Node web service (supports WebSocket).
+# Push this repo to GitHub, then on Render: New > Blueprint > pick the repo.
+services:
+  - type: web
+    name: bombaway
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    autoDeploy: true

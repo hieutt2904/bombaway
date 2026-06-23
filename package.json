@@ -1,0 +1,16 @@
+{
+  "name": "bombaway",
+  "version": "0.1.0",
+  "description": "Bomberman-style LAN multiplayer pixel game (2-8 players over WebSocket)",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
